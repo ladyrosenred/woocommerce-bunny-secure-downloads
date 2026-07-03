@@ -1,0 +1,25 @@
+language: "en-US"
+tone_instructions: "Be concise and direct. Prioritize WordPress, WooCommerce, download authorization, secret handling, and behavioral regressions over style nitpicks."
+reviews:
+  profile: "assertive"
+  high_level_summary: true
+  high_level_summary_in_walkthrough: true
+  changed_files_summary: true
+  collapse_walkthrough: false
+  path_instructions:
+    - path: "**/*.php"
+      instructions: |
+        Focus first on WordPress and WooCommerce security:
+        - capability checks and least-privilege authorization
+        - nonce validation for settings, AJAX, and product-edit flows
+        - input validation, sanitization, and output escaping
+        - secure secret storage and accidental secret disclosure risks
+        - Bunny path normalization, traversal protection, and signed URL integrity
+        - download-permission bypasses, IDOR, CSRF, XSS, and privilege escalation risks
+        Then flag behavioral regressions and missing tests.
+    - path: "**/*.js"
+      instructions: |
+        Focus on DOM XSS, unsafe HTML insertion, trust boundaries around localized admin data, nonce handling, and state-changing requests.
+  tools:
+    ast-grep:
+      essential_rules: true
