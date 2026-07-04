@@ -31,7 +31,7 @@ final class Plugin {
 		Settings::ensure_option();
 
 		load_plugin_textdomain(
-			'woocommerce-bunny-secure-downloads',
+			'in-spiration-bunny-net-secure-downloads-for-woocommerce',
 			false,
 			dirname( plugin_basename( WCBSD_FILE ) ) . '/languages'
 		);
@@ -57,7 +57,7 @@ final class Plugin {
 		?>
 		<div class="notice notice-error">
 			<p>
-				<?php esc_html_e( 'A WooCommerce Bunny Secure Downloads használatához aktív WooCommerce plugin szükséges.', 'woocommerce-bunny-secure-downloads' ); ?>
+				<?php esc_html_e( 'Az In-Spiration Bunny.net Secure Downloads for WooCommerce használatához aktív WooCommerce plugin szükséges.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?>
 			</p>
 		</div>
 		<?php

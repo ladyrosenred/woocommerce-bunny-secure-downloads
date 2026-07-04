@@ -1,4 +1,4 @@
-# Feladat: WooCommerce Bunny Secure Downloads plugin fejlesztése
+# Feladat: In-Spiration Bunny.net Secure Downloads for WooCommerce plugin fejlesztése
 
 Készíts egy WordPress / WooCommerce plugint, amely WooCommerce digitális letölthető termékekhez Bunny Storage + Bunny CDN Pull Zone alapú, nem publikus, tokenes, lejáró letöltési linkeket biztosít.
 
@@ -345,13 +345,13 @@ generate_signed_url(string $relative_path, int $expires_at): string
 Javasolt név:
 
 ```text
-WooCommerce Bunny Secure Downloads
+In-Spiration Bunny.net Secure Downloads for WooCommerce
 ```
 
 Javasolt slug:
 
 ```text
-woocommerce-bunny-secure-downloads
+in-spiration-bunny-net-secure-downloads-for-woocommerce
 ```
 
 Javasolt namespace:
@@ -363,8 +363,8 @@ WCBunnySecureDownloads
 Javasolt fájlstruktúra:
 
 ```text
-woocommerce-bunny-secure-downloads/
-├─ woocommerce-bunny-secure-downloads.php
+in-spiration-bunny-net-secure-downloads-for-woocommerce/
+├─ in-spiration-bunny-net-secure-downloads-for-woocommerce.php
 ├─ readme.txt
 ├─ README.md
 ├─ includes/

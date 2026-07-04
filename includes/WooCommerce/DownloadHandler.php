@@ -68,7 +68,7 @@ final class DownloadHandler {
 			);
 
 			nocache_headers();
-			if ( ! wp_safe_redirect( $signed_url, 302, 'WooCommerce Bunny Secure Downloads' ) ) {
+			if ( ! wp_safe_redirect( $signed_url, 302, 'In-Spiration Bunny.net Secure Downloads for WooCommerce' ) ) {
 				throw new \RuntimeException( 'The signed CDN redirect was rejected.' );
 			}
 			exit;
@@ -83,15 +83,15 @@ final class DownloadHandler {
 
 			if ( class_exists( 'WC_Download_Handler' ) ) {
 				\WC_Download_Handler::download_error(
-					__( 'A védett letöltési link jelenleg nem hozható létre. Kérjük, jelezd az oldal üzemeltetőjének.', 'woocommerce-bunny-secure-downloads' ),
-					__( 'Letöltési hiba', 'woocommerce-bunny-secure-downloads' ),
+					__( 'A védett letöltési link jelenleg nem hozható létre. Kérjük, jelezd az oldal üzemeltetőjének.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+					__( 'Letöltési hiba', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
 					500
 				);
 			}
 
 			wp_die(
-				esc_html__( 'A védett letöltési link jelenleg nem hozható létre.', 'woocommerce-bunny-secure-downloads' ),
-				esc_html__( 'Letöltési hiba', 'woocommerce-bunny-secure-downloads' ),
+				esc_html__( 'A védett letöltési link jelenleg nem hozható létre.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				esc_html__( 'Letöltési hiba', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
 				array( 'response' => 500 )
 			);
 		}

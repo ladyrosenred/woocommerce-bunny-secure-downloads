@@ -31,12 +31,12 @@ final class ProductDownloadPicker {
 			'productScreen'  => $product_screen,
 			'settingsScreen' => $settings_screen,
 			'i18n'           => array(
-				'browse'         => __( 'Tallózás Bunny Storage-ból', 'woocommerce-bunny-secure-downloads' ),
-				'loading'        => __( 'Betöltés…', 'woocommerce-bunny-secure-downloads' ),
-				'networkError'   => __( 'Hálózati hiba történt.', 'woocommerce-bunny-secure-downloads' ),
-				'emptyFolder'    => __( 'A mappa üres.', 'woocommerce-bunny-secure-downloads' ),
-				'connectionOk'   => __( 'A Bunny Storage kapcsolat működik.', 'woocommerce-bunny-secure-downloads' ),
-				'signedUrlReady' => __( 'A rövid lejáratú teszt URL elkészült:', 'woocommerce-bunny-secure-downloads' ),
+				'browse'         => __( 'Tallózás Bunny Storage-ból', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				'loading'        => __( 'Betöltés…', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				'networkError'   => __( 'Hálózati hiba történt.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				'emptyFolder'    => __( 'A mappa üres.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				'connectionOk'   => __( 'A Bunny Storage kapcsolat működik.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				'signedUrlReady' => __( 'A rövid lejáratú teszt URL elkészült:', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
 			),
 		);
 	}
@@ -60,13 +60,13 @@ final class ProductDownloadPicker {
 			<div class="wcbsd-modal" role="dialog" aria-modal="true" aria-labelledby="wcbsd-modal-title">
 				<div class="wcbsd-modal-header">
 					<div>
-						<h2 id="wcbsd-modal-title"><?php esc_html_e( 'Bunny Storage fájl kiválasztása', 'woocommerce-bunny-secure-downloads' ); ?></h2>
+						<h2 id="wcbsd-modal-title"><?php esc_html_e( 'Bunny Storage fájl kiválasztása', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?></h2>
 						<code id="wcbsd-current-path">/</code>
 					</div>
-					<button type="button" class="button-link wcbsd-modal-close" aria-label="<?php esc_attr_e( 'Bezárás', 'woocommerce-bunny-secure-downloads' ); ?>"><span class="dashicons dashicons-no-alt"></span></button>
+					<button type="button" class="button-link wcbsd-modal-close" aria-label="<?php esc_attr_e( 'Bezárás', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?>"><span class="dashicons dashicons-no-alt"></span></button>
 				</div>
 				<div class="wcbsd-modal-toolbar">
-					<button type="button" class="button" id="wcbsd-folder-up" disabled>&larr; <?php esc_html_e( 'Vissza', 'woocommerce-bunny-secure-downloads' ); ?></button>
+					<button type="button" class="button" id="wcbsd-folder-up" disabled>&larr; <?php esc_html_e( 'Vissza', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?></button>
 				</div>
 				<p id="wcbsd-browser-status" class="wcbsd-browser-status" aria-live="polite"></p>
 				<div id="wcbsd-browser-list" class="wcbsd-browser-list"></div>
@@ -102,7 +102,7 @@ final class ProductDownloadPicker {
 
 		wp_send_json_success(
 			array(
-				'message' => __( 'A Bunny Storage kapcsolat működik.', 'woocommerce-bunny-secure-downloads' ),
+				'message' => __( 'A Bunny Storage kapcsolat működik.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
 				'count'   => count( $result ),
 			)
 		);
@@ -129,7 +129,7 @@ final class ProductDownloadPicker {
 			$url = $generator->generate_signed_url( $path, time() + (int) Settings::get( 'expiry_seconds' ) );
 		} catch ( \Throwable $throwable ) {
 			wp_send_json_error(
-				array( 'message' => __( 'A signed URL nem hozható létre. Ellenőrizd az útvonalat, a CDN hostname-et és a Token Authentication Key értékét.', 'woocommerce-bunny-secure-downloads' ) ),
+				array( 'message' => __( 'A signed URL nem hozható létre. Ellenőrizd az útvonalat, a CDN hostname-et és a Token Authentication Key értékét.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ) ),
 				400
 			);
 		}
@@ -149,7 +149,7 @@ final class ProductDownloadPicker {
 	private function authorize_ajax(): void {
 		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 		if ( ! $this->can_manage() ) {
-			wp_send_json_error( array( 'message' => __( 'Nincs jogosultságod ehhez a művelethez.', 'woocommerce-bunny-secure-downloads' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Nincs jogosultságod ehhez a művelethez.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ) ), 403 );
 		}
 	}
 

@@ -18,7 +18,7 @@ final class Logger {
 		wc_get_logger()->debug(
 			$message,
 			array(
-				'source'  => 'woocommerce-bunny-secure-downloads',
+				'source'  => 'in-spiration-bunny-net-secure-downloads-for-woocommerce',
 				'context' => self::redact( $context ),
 			)
 		);

@@ -8,7 +8,8 @@ use WCBunnySecureDownloads\Security\Encryption;
 defined( 'ABSPATH' ) || exit;
 
 final class Settings {
-	public const OPTION_NAME = 'wcbsd_settings';
+	public const OPTION_NAME        = 'bsdfw_settings';
+	public const LEGACY_OPTION_NAME = 'wcbsd_settings';
 
 	/**
 	 * @return array<string, mixed>
@@ -33,16 +34,28 @@ final class Settings {
 	}
 
 	public static function ensure_option(): void {
-		if ( false === get_option( self::OPTION_NAME, false ) ) {
-			add_option( self::OPTION_NAME, self::defaults(), '', false );
+		if ( false !== get_option( self::OPTION_NAME, false ) ) {
+			return;
 		}
+
+		$legacy = get_option( self::LEGACY_OPTION_NAME, false );
+		if ( is_array( $legacy ) ) {
+			add_option( self::OPTION_NAME, wp_parse_args( $legacy, self::defaults() ), '', false );
+			return;
+		}
+
+		add_option( self::OPTION_NAME, self::defaults(), '', false );
 	}
 
 	/**
 	 * @return array<string, mixed>
 	 */
 	public static function all(): array {
-		$stored = get_option( self::OPTION_NAME, array() );
+		$stored = get_option( self::OPTION_NAME, false );
+		if ( false === $stored ) {
+			$stored = get_option( self::LEGACY_OPTION_NAME, array() );
+		}
+
 		return wp_parse_args( is_array( $stored ) ? $stored : array(), self::defaults() );
 	}
 

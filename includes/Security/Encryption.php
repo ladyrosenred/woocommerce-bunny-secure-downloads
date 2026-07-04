@@ -129,6 +129,7 @@ final class Encryption {
 			throw new RuntimeException( 'No WordPress secret key material is available.' );
 		}
 
+		// Keep the legacy context string so existing encrypted settings remain decryptable after the slug rename.
 		return hash_hmac( 'sha256', 'woocommerce-bunny-secure-downloads:v1', $material, true );
 	}
 

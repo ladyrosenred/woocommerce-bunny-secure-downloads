@@ -1,4 +1,4 @@
-=== WooCommerce Bunny Secure Downloads ===
+=== In-Spiration Bunny.net Secure Downloads for WooCommerce ===
 Contributors: blackfit
 Tags: woocommerce, bunnycdn, digital-downloads, secure-downloads
 Requires at least: 6.5
@@ -12,7 +12,7 @@ Expiring Bunny CDN downloads and a Bunny Storage file picker for WooCommerce dow
 
 == Description ==
 
-WooCommerce Bunny Secure Downloads adds a narrow download adapter for WooCommerce:
+In-Spiration Bunny.net Secure Downloads for WooCommerce adds a narrow download adapter for WooCommerce:
 
 * select files from one Bunny Storage Zone in the product editor;
 * store `bunny://folder/file.ext` references in downloadable products;

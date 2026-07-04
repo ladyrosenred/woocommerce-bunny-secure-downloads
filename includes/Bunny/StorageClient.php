@@ -23,7 +23,7 @@ final class StorageClient {
 		if ( '' === $this->storage_zone || '' === $this->access_key ) {
 			return new WP_Error(
 				'wcbsd_missing_storage_configuration',
-				__( 'A Storage Zone neve és a Storage Access Key megadása kötelező.', 'woocommerce-bunny-secure-downloads' )
+				__( 'A Storage Zone neve és a Storage Access Key megadása kötelező.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' )
 			);
 		}
 
@@ -31,7 +31,7 @@ final class StorageClient {
 			$relative_path = PathSanitizer::normalize( $relative_path, true );
 			$storage_path  = PathSanitizer::join( $this->root_path, $relative_path );
 		} catch ( \InvalidArgumentException $exception ) {
-			return new WP_Error( 'wcbsd_invalid_path', __( 'A megadott mappaútvonal érvénytelen.', 'woocommerce-bunny-secure-downloads' ) );
+			return new WP_Error( 'wcbsd_invalid_path', __( 'A megadott mappaútvonal érvénytelen.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ) );
 		}
 
 		$url = 'https://' . $this->endpoint . '/' . rawurlencode( $this->storage_zone ) . '/';
@@ -54,18 +54,18 @@ final class StorageClient {
 		if ( is_wp_error( $response ) ) {
 			return new WP_Error(
 				'wcbsd_storage_request_failed',
-				__( 'A Bunny Storage nem érhető el. Ellenőrizd az endpointot és a hálózati kapcsolatot.', 'woocommerce-bunny-secure-downloads' )
+				__( 'A Bunny Storage nem érhető el. Ellenőrizd az endpointot és a hálózati kapcsolatot.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' )
 			);
 		}
 
 		$status = wp_remote_retrieve_response_code( $response );
 		if ( 200 !== $status ) {
 			$message = match ( $status ) {
-				401 => __( 'A Bunny Storage elutasította a hozzáférést. Ellenőrizd a Storage Access Key értékét.', 'woocommerce-bunny-secure-downloads' ),
-				404 => __( 'A Storage Zone vagy a megadott mappa nem található.', 'woocommerce-bunny-secure-downloads' ),
+				401 => __( 'A Bunny Storage elutasította a hozzáférést. Ellenőrizd a Storage Access Key értékét.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
+				404 => __( 'A Storage Zone vagy a megadott mappa nem található.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
 				default => sprintf(
 					/* translators: %d: HTTP status code. */
-					__( 'A Bunny Storage hibát adott vissza (HTTP %d).', 'woocommerce-bunny-secure-downloads' ),
+					__( 'A Bunny Storage hibát adott vissza (HTTP %d).', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ),
 					$status
 				),
 			};
@@ -76,7 +76,7 @@ final class StorageClient {
 		if ( ! is_array( $decoded ) ) {
 			return new WP_Error(
 				'wcbsd_storage_invalid_response',
-				__( 'A Bunny Storage válasza nem értelmezhető.', 'woocommerce-bunny-secure-downloads' )
+				__( 'A Bunny Storage válasza nem értelmezhető.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' )
 			);
 		}
 

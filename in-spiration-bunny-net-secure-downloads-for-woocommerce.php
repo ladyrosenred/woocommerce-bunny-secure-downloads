@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name:       WooCommerce Bunny Secure Downloads
- * Plugin URI:        https://github.com/blackfit/woocommerce-bunny-secure-downloads
+ * Plugin Name:       In-Spiration Bunny.net Secure Downloads for WooCommerce
+ * Plugin URI:        https://github.com/blackfit/bunny-secure-downloads-for-woocommerce
  * Description:       Expiring Bunny CDN downloads for WooCommerce downloadable products, with a Bunny Storage file picker.
  * Version:           1.0.4
  * Requires at least: 6.5
@@ -12,7 +12,7 @@
  * Author:            BlackFit
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       woocommerce-bunny-secure-downloads
+ * Text Domain:       in-spiration-bunny-net-secure-downloads-for-woocommerce
  * Domain Path:       /languages
  */
 

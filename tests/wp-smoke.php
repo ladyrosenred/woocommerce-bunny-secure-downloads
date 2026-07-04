@@ -2,7 +2,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-require_once dirname( __DIR__ ) . '/woocommerce-bunny-secure-downloads.php';
+require_once dirname( __DIR__ ) . '/in-spiration-bunny-net-secure-downloads-for-woocommerce.php';
 
 use Automattic\WooCommerce\Internal\ProductDownloads\ApprovedDirectories\Register as ApprovedDirectories;
 use Automattic\WooCommerce\Internal\Utilities\URL;

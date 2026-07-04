@@ -1,4 +1,4 @@
-# WooCommerce Bunny Secure Downloads
+# In-Spiration Bunny.net Secure Downloads for WooCommerce
 
 A plugin WooCommerce letölthető termékeit kapcsolja össze egy Bunny Storage Zone-nal és az ahhoz tartozó Bunny CDN Pull Zone-nal. A vásárló a WooCommerce saját jogosultság-ellenőrzésén keresztül indítja a letöltést, majd rövid lejáratú, Advanced Token Authentication aláírással védett CDN URL-re kap HTTP 302 átirányítást. A WordPress szerver nem tölti le és nem streameli a fájlt.
 
@@ -31,7 +31,7 @@ Aktuális Bunny referencia:
 
 ## Telepítés
 
-1. Töltsd fel a `woocommerce-bunny-secure-downloads.zip` fájlt a WordPress **Bővítmények → Új hozzáadása → Bővítmény feltöltése** oldalon.
+1. Töltsd fel a `in-spiration-bunny-net-secure-downloads-for-woocommerce.zip` fájlt a WordPress **Bővítmények → Új hozzáadása → Bővítmény feltöltése** oldalon.
 2. Aktiváld a plugint.
 3. Éles környezetben adj legalább 32 karakteres, véletlen kulcsot a `wp-config.php` fájlhoz:
 
