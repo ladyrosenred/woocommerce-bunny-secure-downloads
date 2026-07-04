@@ -1,5 +1,5 @@
 === In-Spiration Bunny.net Secure Downloads for WooCommerce ===
-Contributors: blackfit
+Contributors: in-spiration
 Tags: woocommerce, bunnycdn, digital-downloads, secure-downloads
 Requires at least: 6.5
 Tested up to: 7.0

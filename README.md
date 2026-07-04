@@ -45,7 +45,7 @@ define( 'WC_BUNNY_SECRET_KEY', 'legalabb-32-karakteres-veletlen-titkos-kulcs' );
 
 - **Plugin engedélyezése:** a `bunny://` letöltési adapter be- vagy kikapcsolása.
 - **Storage Zone Name:** a Bunny Storage Zone neve.
-- **Storage Endpoint / Region:** például `storage.bunnycdn.com`, `ny.storage.bunnycdn.com` vagy a teljes `https://storage.bunnycdn.com/blackfit-videotar` Storage Zone URL. Teljes URL beillesztésekor a plugin az üres Storage Zone Name mezőt is automatikusan kitölti.
+- **Storage Endpoint / Region:** például `storage.bunnycdn.com`, `ny.storage.bunnycdn.com` vagy a teljes `https://storage.bunnycdn.com/inspiration-files` Storage Zone URL. Teljes URL beillesztésekor a plugin az üres Storage Zone Name mezőt is automatikusan kitölti.
 - **Storage Access Key:** kizárólag a szerveroldali fájllistázáshoz használt Storage Zone password.
 - **CDN Hostname:** például `files.example.com` vagy `https://files.example.com/`. A teljes URL copy-paste értéket a plugin automatikusan hostname-re normalizálja.
 - **CDN Token Authentication Key:** a Pull Zone URL Token Authentication Key értéke.

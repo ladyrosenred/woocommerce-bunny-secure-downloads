@@ -191,7 +191,7 @@ final class SettingsPage {
 						<th scope="row"><label for="wcbsd-storage-endpoint"><?php esc_html_e( 'Storage Endpoint / Region', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?></label></th>
 						<td>
 							<input id="wcbsd-storage-endpoint" class="regular-text" type="text" name="<?php echo esc_attr( Settings::OPTION_NAME ); ?>[storage_endpoint]" value="<?php echo esc_attr( $settings['storage_endpoint'] ); ?>" placeholder="storage.bunnycdn.com">
-							<p class="description"><?php esc_html_e( 'Hostname vagy teljes Storage Zone URL is megadható. Példa: https://storage.bunnycdn.com/blackfit-videotar — ebből a plugin az endpointot és az üres Storage Zone Name mezőt is automatikusan kitölti.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?></p>
+							<p class="description"><?php esc_html_e( 'Hostname vagy teljes Storage Zone URL is megadható. Példa: https://storage.bunnycdn.com/inspiration-files — ebből a plugin az endpointot és az üres Storage Zone Name mezőt is automatikusan kitölti.', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ); ?></p>
 						</td>
 					</tr>
 					<?php $this->render_secret_row( 'storage_access_key', __( 'Storage Access Key', 'in-spiration-bunny-net-secure-downloads-for-woocommerce' ) ); ?>
