@@ -20,7 +20,7 @@ All notable changes to this project are documented in this file.
 
 ### Fixed
 
-- A teljes Bunny Storage Zone URL, például `https://storage.bunnycdn.com/blackfit-videotar`, most az endpoint mellett az üres Storage Zone Name mezőt is automatikusan kitölti az URL első path szegmenséből.
+- A teljes Bunny Storage Zone URL, például `https://storage.bunnycdn.com/inspiration-files`, most az endpoint mellett az üres Storage Zone Name mezőt is automatikusan kitölti az URL első path szegmenséből.
 
 ## [1.0.1] - 2026-07-01
 

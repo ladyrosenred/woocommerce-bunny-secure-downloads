@@ -2,7 +2,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-require_once dirname( __DIR__ ) . '/in-spiration-bunny-net-secure-downloads-for-woocommerce.php';
+require_once dirname( __DIR__ ) . '/woocommerce-bunny-secure-downloads.php';
 
 use Automattic\WooCommerce\Internal\ProductDownloads\ApprovedDirectories\Register as ApprovedDirectories;
 use Automattic\WooCommerce\Internal\Utilities\URL;
@@ -67,7 +67,7 @@ $sanitized     = $settings_page->sanitize_settings(
 	array(
 		'enabled'            => '1',
 		'storage_zone'       => '',
-		'storage_endpoint'   => 'https://storage.bunnycdn.com/blackfit-videotar',
+		'storage_endpoint'   => 'https://storage.bunnycdn.com/inspiration-files',
 		'storage_access_key' => 'storage-secret-value',
 		'cdn_hostname'       => 'https://files.example.com/copied/path/?from=paste',
 		'cdn_token_key'      => 'cdn-secret-value',
@@ -77,7 +77,7 @@ $sanitized     = $settings_page->sanitize_settings(
 );
 
 if ( 'downloads' !== $sanitized['root_path']
-	|| 'blackfit-videotar' !== $sanitized['storage_zone']
+	|| 'inspiration-files' !== $sanitized['storage_zone']
 	|| 'storage.bunnycdn.com' !== $sanitized['storage_endpoint']
 	|| 'files.example.com' !== $sanitized['cdn_hostname']
 	|| str_contains( $sanitized['storage_access_key'], 'storage-secret-value' )
